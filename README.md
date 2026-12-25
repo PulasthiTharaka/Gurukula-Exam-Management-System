@@ -38,6 +38,10 @@ The examination and grading module of Gurukula, a tutoring management system bui
 |:---:|:---:|
 |<img src="docs/screenshots/manage-marks.jpg" width="400" alt="Manage marks">|<img src="docs/screenshots/results.jpg" width="400" alt="Results">|
 
+|Add an enrolment|
+|:---:|
+|<img src="docs/screenshots/add-enrolment.jpg" width="400" alt="Add an enrolment">|
+
 The navigation bar in these 2021 screenshots shows the full team system.
 
 ## Design
