@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Build output
+/frontend/build/
+/frontend/coverage/
+
+# Laravel uploads and generated files
+/backend/public/storage
+/backend/public/public.exams/
+/backend/storage/*.key
+.phpunit.result.cache
+
+# Logs, IDEs and OS files
+*.log
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
