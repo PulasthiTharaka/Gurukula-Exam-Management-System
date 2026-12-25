@@ -1,0 +1,527 @@
+.loginImg1{
+  position: absolute;
+  top:0%;
+  right:0%;
+  width:390px;
+  height: 440px
+  }
+
+.login11 {
+  position: absolute;
+  top: 23%;
+  left: 15%;
+  width: 400px;
+  height: 450px;
+  border-radius: 5px;
+  border: 5px solid rgb(5, 6, 70);
+}
+
+.login11:hover {
+  
+}
+
+
+.formlogin {
+  width: 300px;
+  margin-left: 20px;
+  margin-top: 60px;
+  font-family:  inherit;
+  font-weight: bold;
+  font-size: 12px;
+  background-color: rgb(255, 255, 255);
+  color: rgba(0, 0, 0, 0.966);
+  border: 1px solid rgba(0, 0, 0, 0.945);
+  height: 35px;
+  border-radius: 1px;
+  letter-spacing: 2px;
+  position: absolute;
+  left: 5%;
+}
+
+input:hover {
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  transform: scale(1.1);
+  transition: transform 1.2s;
+}
+
+.h1{
+  position: absolute;
+  top:12%; 
+  left:25%;;
+  font-size: 45px;
+  font-family:Arial, Helvetica, sans-serif;
+  font-weight: 700;
+}
+
+.enrollbtn {
+  color: rgb(255, 255, 255);
+  background-Color:#0084B4;
+  text-align: center;
+  padding: 15px 40px;
+  border: 1px solid rgba(0, 0, 0, 0.945);
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: Arial Rounded MT, Bold;
+  position: absolute;
+  right: 24%;
+  top: 57%;
+  width: 200px;
+}
+
+.enrollbtn:hover {
+  transform: scale(1.1);
+  transition: transform 1.2s;
+  background: linear-gradient(to right, #010863 0%, #001149ee 100%);
+}
+
+.circle1 {
+  position: absolute;
+  top: 15%;
+  right: 20%;
+  background: linear-gradient(to right, #010863 0%, #001149ee 100%);
+  width: 800px;
+  height: 600px;
+}
+
+.loginImg {
+  width: 770px;
+  height: 570px;
+  position: absolute;
+  left: 2%;
+  top: 2%;
+}
+
+.enrolldiv {
+  position: absolute;
+  width: 1450px;
+  height: 600px;
+  left: 3%;
+  top: 15%;
+}
+
+.addenroll {
+  position: absolute;
+  width: 400px;
+  height: 500px;
+  background-color: #ffffffa9;
+  border-radius: 2px;
+  border: 4px solid rgba(0, 0, 0, 0.911);
+  left: 10%;
+  top: 8%;
+}
+
+.addenroll:hover {
+  transform: scale(1.1);
+  transition: transform 1.2s;
+  }
+
+.backEnroll {
+  position: absolute;
+  top: 2%;
+  right: 8%;
+  width: 1000px;
+  height: 600px;
+}
+
+.enrollimg {
+  width: 1000px;
+  height: 600px;
+  position: absolute;
+  left: 17%;
+  top: 0%;
+  opacity: 0.3;
+}
+
+.venrollbtn {
+  color: rgb(255, 255, 255);
+  background-color: #0084B4;
+  text-align: center;
+  padding: 15px 40px;
+  border: 1px solid rgba(0, 0, 0, 0.945);
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: Arial Rounded MT, Bold;
+  position: absolute;
+  right: 5%;
+  top: 80%;
+  width: 200px;
+}
+
+.venrollbtn:hover {
+  transform: scale(1.1);
+  transition: transform 1.2s;
+  background: linear-gradient(to right, #050361 0%, #1f1747ee 100%);
+}
+
+.search1 {
+  position: absolute;
+  top: 13%;
+  width: 300px;
+  height: 40px;
+  left: 60%;
+  background-color: none;
+  color: rgb(255, 255, 255);
+  border: 1px solid #4400ff;
+  font-size: 15px;
+  border-radius: 10px;
+  border: 1px solid black;
+  text-align: center;
+}
+
+.viewenroll{
+  position: absolute;
+  width: 1000px;
+  top:25%;
+  left: 18%;
+}
+
+
+.viewtable{
+  position: absolute;
+  top:0%;
+  width: 900px;
+  height: 450px;
+  right:10%;
+  border: 4px solid rgb(5, 6, 70);
+  border-radius: 0 15px 15px 0;
+  -webkit-border-radius: 0 15px 15px 0;
+  -moz-border-radius: 0 15px 15px 0;
+  -ms-border-radius: 0 15px 15px 0;
+  -o-border-radius: 0 15px 15px 0;
+}
+
+.regimg33{
+  width: 600px;
+  height: 600px;
+  position: absolute;
+  left: 0;
+  border-radius:15px 0 0 15px;
+  -webkit-border-radius:15px 0 0 15px;
+  -moz-border-radius:15px 0 0 15px;
+  -ms-border-radius:15px 0 0 15px;
+  -o-border-radius:15px 0 0 15px;
+}
+
+.ecoll{
+  padding:10px;
+}
+
+.deleteview{
+  color: rgb(255, 255, 255);
+  background-color: #0084B4;
+  text-align: center;
+  padding: 5px 15px;
+  border: 1px solid rgba(0, 0, 0, 0.945);
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: Arial Rounded MT, Bold;
+ margin-left: -10px;
+ cursor: pointer;
+ 
+}
+
+.deleteview:hover{
+transform: scale(1.1);
+transition: transform 1.2s;
+background-color: rgb(0, 27, 85);
+}
+
+
+.updateview{
+  color: rgb(255, 255, 255);
+  background-color: #0084B4;
+  border: 1px solid rgba(0, 0, 0, 0.945);
+  text-align: center;
+  padding: 5px 15px;
+  border: 1px solid rgba(0, 0, 0, 0.945);
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: Arial Rounded MT, Bold;
+  margin-left: 10px;
+  cursor: pointer;
+
+}
+
+.updateview:hover{
+  transform: scale(1.1);
+  transition: transform 1.2s;
+  background-color: rgb(0, 27, 85);
+  }
+
+
+  .textallMarks1{
+    color:#0084B4;
+    position: absolute;
+    left: 10%;
+    top:15%;
+    font-weight:bold;
+  }
+
+  .printbutton2{
+    color: rgb(255, 255, 255);
+    background-color: #0084B4;
+    text-align: center;
+    padding: 6px 20px;
+    border: 1px solid rgba(0, 26, 255, 0.945);
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: Arial Rounded MT, Bold;
+    text-decoration: none;
+    cursor: pointer;
+    margin-left: 50px;
+    position: absolute;
+    left:45%;
+    top:17%;
+  }
+  
+  .printbutton2:hover{
+    transform: scale(1.1);
+    transition: transform 1.2s;
+    background-color: rgb(0, 27, 85);
+  }
+
+  .printbutton3{
+    color: rgb(255, 255, 255);
+    background-color: #0084B4;
+    text-align: center;
+    padding: 6px 20px;
+    border: 1px solid rgba(0, 26, 255, 0.945);
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: Arial Rounded MT, Bold;
+    text-decoration: none;
+    cursor: pointer;
+    margin-left: 50px;
+    position: absolute;
+    left:35%;
+    top:17%;
+  }
+  
+  .printbutton3:hover{
+    transform: scale(1.1);
+    transition: transform 1.2s;
+    background-color: rgb(0, 27, 85);
+  }
+
+.pagination {
+  display: inline-block;
+  position: absolute;
+  top:90%;
+  right:40%;
+}
+
+.pagination a {
+  color: black;
+  float: left;
+  padding: 10px 20px;
+  text-decoration: none;
+}
+
+.pagination a.active {
+  background-color: rgb(5, 6, 70);
+  color: white;
+}
+
+.pagination a:hover:not(.active) {background-color: #ddd;}
+
+
+
+.loginImgenroll{
+  width: 390px;
+  height: 490px;
+  position: absolute;
+  left: 0.5%;
+  top: 0.5%;
+}
+
+.enrollText{
+  position: absolute;
+  top:10%;
+  left:20%;
+  font-size: 45px;
+  font-family:Arial, Helvetica, sans-serif;
+  font-weight: 700;
+
+}
+.formlogin1 {
+  width: 300px;
+  margin-left: 20px;
+  margin-top: 135px;
+  font-family:  inherit;
+  font-weight: bold;
+  font-size: 12px;
+  background-color: rgb(255, 255, 255);
+  color: rgba(0, 0, 0, 0.966);
+  border: 1px solid rgba(0, 0, 0, 0.945);
+  height: 35px;
+  border-radius: 1px;
+  letter-spacing: 2px;
+  position: absolute;
+  left: 5%;
+}
+
+.search12{
+    background-color: rgb(255, 255, 255);
+    font-size: 15px;
+    width: 300px;
+  height: 40px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    color: black;
+    border:4px solid rgb(5, 6, 70);
+    border-radius:20px;
+    -webkit-border-radius:20px;
+    -moz-border-radius:20px;
+    -ms-border-radius:20px;
+    -o-border-radius:20px;
+    position: absolute;
+    top:17%;
+    right:20%;
+}
+
+
+.manageenroll{
+position: absolute;
+right: 60%;
+top: 16%;
+font-family:  inherit;
+font-size: 40px;
+font-weight: bold;
+}
+
+/*Update Enroll*/
+
+.updateEnrollform{
+  position: absolute;
+  top: 23%;
+  left: 15%;
+  width: 400px;
+  height: 450px;
+  border-radius: 5px;
+  border: 5px solid rgb(5, 6, 70);
+}
+
+.loginImgupdate{
+  position: absolute;
+  top:0%;
+  right:0%;
+  width:390px;
+  height: 440px
+  }
+
+
+
+.updateEnrollform:hover {
+  transform: scale(1.1);
+  transition: transform 1.2s;
+}
+
+
+.updateEnrollform1 {
+  width: 200px;
+  margin-left: 20px;
+  margin-top: 100px;
+  font-family:  inherit;
+  font-weight: bold;
+  font-size: 12px;
+  background-color: rgb(255, 255, 255);
+  color: rgba(0, 0, 0, 0.966);
+  border: 1px solid rgba(0, 0, 0, 0.945);
+  height: 35px;
+  border-radius: 1px;
+  letter-spacing: 2px;
+  position: absolute;
+  left: 32%;
+}
+
+.updateEnrollform1:hover {
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  transform: scale(1.1);
+  transition: transform 1.2s;
+}
+
+.updatelable{
+  position: absolute;
+  left: 5%;
+  font-weight: bold;
+  margin-top:110px;
+
+}
+
+.updateenrolltext{
+  position: absolute;
+  margin-left: 80px;
+  margin-top:20px;
+  font-size:40px;
+  color:rgb(5, 6, 70);
+  font-weight: bold;
+}
+
+.e_updatebtn{
+  color: rgb(255, 255, 255);
+  background-color: #0084B4;
+  text-align: center;
+  padding: 12px 50px;
+  border: 1px solid rgba(0, 26, 255, 0.945);
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: Arial Rounded MT, Bold;
+  text-decoration: none;
+  cursor: pointer;
+  margin-left: 50px;
+  position: absolute;
+  left:18%;
+  top:60%;
+}
+
+.e_updatebtn:hover{
+  transform: scale(1.1);
+  transition: transform 1.2s;
+  background-color: rgb(0, 27, 85);
+}
+
+.v_updatebtn{
+  color: rgb(255, 255, 255);
+  background-color: #0084B4;
+  text-align: center;
+  padding: 15px 50px;
+  border: 1px solid rgba(0, 26, 255, 0.945);
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: Arial Rounded MT, Bold;
+  text-decoration: none;
+  cursor: pointer;
+  margin-left: 50px;
+  position: absolute;
+  left:5%;
+  top:87%;
+}
+
+.v_updatebtn:hover{
+  transform: scale(1.1);
+  transition: transform 1.2s;
+  background-color: rgb(0, 27, 85);
+}
+
+.updatebacksqure{
+  position: absolute;
+  top:15%;
+  left:30%;
+  width:1000px;
+  height:580px;
+  background-color:rgb(0, 27, 85);
+}
+
+
+.loginImg1111{
+  position: absolute;
+  top:5%;
+  left:5%;
+  width:900px;
+  height:520px;
+}
+
+  

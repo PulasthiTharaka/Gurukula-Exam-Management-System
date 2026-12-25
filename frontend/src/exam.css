@@ -1,0 +1,745 @@
+.topic {
+  position: absolute;
+  right: 60%;
+  top:12%;
+  color: rgb(0, 27, 85);
+  font-size: 50px;
+  font-family: Arial Rounded MT, Bold;
+  font-weight: 900;
+}
+
+.topic1 {
+  position: absolute;
+  right: 70%;
+  top:12%;
+  color: rgb(0, 27, 85);
+  font-size: 40px;
+  font-family: Arial Rounded MT, Bold;
+  font-weight: 900;
+}
+
+
+.search123 {
+  position: absolute;
+  top: 13%;
+  width: 300px;
+  height: 40px;
+  left: 60%;
+  background-color: none;
+  color: rgb(255, 255, 255);
+  border: 1px solid #4400ff;
+  font-size: 15px;
+  border-radius: 10px;
+  border: 1px solid black;
+  text-align: center;
+}
+
+.dive {
+  width: 1400px;
+  height: 820px;
+  position: absolute;
+  background: rgb(255, 255, 255);
+  top: 22%;
+  left: 5%;
+  border: 1px solid rgba(0, 0, 0, 0.945);
+  
+}
+
+.container1 {
+  width: 900px;
+  height: 820px;
+  position: absolute;
+  top: 0%;
+  right: 0%;
+ 
+}
+.buttonSubmit123{
+  color: rgb(255, 255, 255);
+  background-color: #0084B4;
+  text-align: center;
+  padding: 6px 10px;
+  border: 1px solid rgba(4, 0, 255, 0.945);
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: Arial Rounded MT, Bold;
+  text-decoration: none;
+  cursor: pointer;
+  margin-left: -50px;
+  position: absolute;
+
+}
+
+.buttonSubmit123:hover{
+  color: white;
+  background-color: rgb(0, 27, 85);
+  transform: scale(1.1);
+  transition: transform 1.2s;
+}
+
+.buttonSubmit1234{
+  color: rgb(255, 255, 255);
+  background-color: #0084B4;
+  text-align: center;
+  padding: 10px 30px;
+  border: 1px solid rgba(4, 0, 255, 0.945);
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: Arial Rounded MT, Bold;
+  text-decoration: none;
+  cursor: pointer;
+  margin-left: -50px;
+  position: absolute;
+  left:16%;
+  top:42%;
+
+}
+
+.buttonSubmit1234:hover{
+  color: white;
+  background-color: rgb(0, 27, 85);
+  transform: scale(1.1);
+  transition: transform 1.2s;
+}
+
+.regimg2 {
+  width: 600px;
+  height: 518px;
+  position: absolute;
+  left: 0;
+  opacity: 0.9;
+  border-radius: 10px 0 0 10px;
+}
+
+.c1 {
+  color: black;
+  font-size: 20px;
+  font-family: Arial Rounded MT, Bold;
+  font-weight: 900;
+  margin-left: 2%;
+}
+
+.c2 {
+  color: black;
+  font-size: 20px;
+  font-family: Arial Rounded MT, Bold;
+  font-weight: 900;
+  margin-left: 6%;
+}
+
+.c3 {
+  color: black;
+  font-size: 20px;
+  font-family: Arial Rounded MT, Bold;
+  font-weight: 900;
+  margin-left: 10%;
+}
+
+.c4 {
+  color: black;
+  font-size: 20px;
+  font-family: Arial Rounded MT, Bold;
+  font-weight: 900;
+  margin-left: 14%;
+}
+
+.c5 {
+  color: black;
+  font-size: 20px;
+  font-family: Arial Rounded MT, Bold;
+  font-weight: 900;
+  margin-left: 18%;
+}
+
+.buttonSubmit {
+  color: rgb(0, 0, 0);
+  background: linear-gradient(to right, #ff7300 0%, #ffd900ee 100%);
+  text-align: center;
+  padding: 15px 60px;
+  border: 1px solid rgba(255, 0, 0, 0.945);
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: Arial Rounded MT, Bold;
+  position: absolute;
+  right: 65%;
+  top: 50%;
+  width: 180px;
+}
+
+.buttonSubmit:hover{
+  transform: scale(1.1);
+  transition: transform 1.2s;
+}
+
+.buttonDelete {
+  color: rgb(0, 0, 0);
+  background: linear-gradient(to right, #ff7300 0%, #ffd900ee 100%);
+  text-align: center;
+  padding: 15px 60px;
+  border: 1px solid rgba(255, 0, 0, 0.945);
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: Arial Rounded MT, Bold;
+  position: absolute;
+  right: 80%;
+  top: 50%;
+  width: 180px;
+}
+
+.form5 {
+  width: 300px;
+  font-family: Times New Roman;
+  font-weight: bold;
+  font-size: 12px;
+  background-color: rgb(255, 255, 255);
+  color: rgba(0, 0, 0, 0.966);
+  border: 2px solid #000000;
+  padding: 6px;
+  height: 40px;
+  border-radius: 10px;
+  letter-spacing: 2px;
+  position: absolute;
+  margin-top: 200px;
+  left: 7%;
+}
+
+::-webkit-file-upload-button {
+  font-family: Times New Roman;
+  font-weight: bold;
+  font-size: 15px;
+  background-color: rgb(255, 255, 255);
+  color: rgba(0, 0, 0, 0.966);
+  border: none;
+  padding: 8px;
+  border-radius: 10px;
+  letter-spacing: 2px;
+  opacity: 0.7;
+}
+
+
+
+
+/*All Marks Page */
+
+.cols111{
+  color: black;
+  font-size: 18px;
+  font-family: Arial Rounded MT, Bold;
+  font-weight: 900;
+
+  padding-top: 15px;
+}
+
+.cols222{
+  color: black;
+  font-size: 18px;
+  font-family: Arial Rounded MT, Bold;
+  font-weight: 900;
+ 
+  padding-top: 15px;
+}
+
+
+.cols333{
+  color: black;
+  font-size: 18px;
+  font-family: Arial Rounded MT, Bold;
+  font-weight: 900;
+ 
+  padding-top: 15px;
+}
+
+.buttonDelete111 {
+  color: rgb(255, 255, 255);
+  background-color: #0084B4;
+  text-align: center;
+  padding: 6px 20px;
+  border: 1px solid rgba(4, 0, 255, 0.945);
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: Arial Rounded MT, Bold;
+  text-decoration: none;
+  cursor: pointer;
+  margin-left: -100px;
+  position: absolute;
+  
+}
+.buttonDelete111:hover{
+  background-color: rgb(0, 27, 85);
+  transform: scale(1.1);
+  transition: transform 1.2s;
+}
+
+
+.buttonSubmit111 {
+  color: rgb(255, 255, 255);
+  background-color: #0084B4;
+  text-align: center;
+  padding: 6px 20px;
+  border: 1px solid rgba(0, 26, 255, 0.945);
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: Arial Rounded MT, Bold;
+  text-decoration: none;
+  cursor: pointer;
+  margin-left: 50px;
+  position: absolute;
+ ;
+}
+
+.buttonSubmit111:hover{
+  background-color: rgb(0, 27, 85);
+  transform: scale(1.1);
+  transition: transform 1.2s;
+}
+
+.searchAllMarks{
+  position: absolute;
+  top: 13%;
+  width: 300px;
+  height: 35px;
+  left: 60%;
+  background-color: none;
+  color: rgb(0, 0, 0);
+  border: 2px solid rgb(0, 27, 85);
+  font-size: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.textallMarks{
+  color:#0084B4;
+  position: absolute;
+  left: 10%;
+  top:12%;
+  font-weight:bold;
+}
+
+
+.divAllMark{
+position: absolute;
+top:27%;
+width: 80%;
+left: 10%;
+}
+
+.r-pdf{
+  background-color: rgb(255, 255, 255);
+  width:100%;
+  position:absolute;
+  top:0%;
+  height:100px;
+}
+
+.printbutton{
+  color: rgb(255, 255, 255);
+  background-color: #0084B4;
+  text-align: center;
+  padding: 6px 20px;
+  border: 1px solid rgba(0, 26, 255, 0.945);
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: Arial Rounded MT, Bold;
+  text-decoration: none;
+  cursor: pointer;
+  margin-left: 50px;
+  position: absolute;
+  left:30%;
+  top:13%;
+}
+
+.printbutton:hover{
+  transform: scale(1.1);
+  transition: transform 1.2s;
+  background-color: rgb(0, 27, 85);
+}
+
+.printbutton1{
+  color: rgb(255, 255, 255);
+  background-color: #0084B4;
+  text-align: center;
+  padding: 6px 20px;
+  border: 1px solid rgba(0, 26, 255, 0.945);
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: Arial Rounded MT, Bold;
+  text-decoration: none;
+  cursor: pointer;
+  margin-left: 50px;
+  position: absolute;
+  left:49%;
+  top:5%;
+}
+
+.printbutton1:hover{
+  transform: scale(1.1);
+  transition: transform 1.2s;
+  background-color: rgb(0, 27, 85);
+}
+
+
+.printbutton4{
+  color: rgb(255, 255, 255);
+  background-color: #0084B4;
+  text-align: center;
+  padding: 6px 20px;
+  border: 1px solid rgba(0, 26, 255, 0.945);
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: Arial Rounded MT, Bold;
+  text-decoration: none;
+  cursor: pointer;
+  position: absolute;
+  right:45%;
+  top:13%;
+}
+
+.printbutton4:hover{
+  transform: scale(1.1);
+  transition: transform 1.2s;
+  background-color: rgb(0, 27, 85);
+}
+
+/*Add Mark page*/
+
+.addmarkpage{
+  width: 420px;
+  height: 450px;
+  position: absolute;
+  top: 27%;
+  left: 10%;
+  background-color:white;
+  border: 4px solid rgb(0, 27, 85);
+  border-radius:5px;
+  -webkit-border-radius:5px;
+  -moz-border-radius:5px;
+  -ms-border-radius:5px;
+  -o-border-radius:5px;
+}
+
+
+.addmarkpage:hover{
+  transform: scale(1.1);
+  transition: transform 1.2s;
+}
+
+.markform1{
+  width: 300px;
+  font-family: Times New Roman;
+  font-weight: bold;
+  font-size: 12px;
+  background-color: rgb(255, 255, 255);
+  color: rgba(0, 0, 0, 0.966);
+  border: 2px solid #000000;
+  padding: 6px;
+  height: 40px;
+  margin-top: 80px;
+  border-radius: 10px;
+  letter-spacing: 2px;
+  position: absolute;
+  left: 12%;
+
+}
+
+.titlemark{
+  position: absolute;
+top:4%;
+left:15%;
+  color: rgb(0, 27, 85);
+  font-size: 30px;
+  font-family: Arial Rounded MT, Bold;
+  font-weight: 900;
+}
+
+.regimgmark{
+  position: absolute;
+  width: 410px;
+  height: 440px;
+  left:0.5%;
+  top:0.5%;
+}
+
+.markaddbtn{
+  color: rgb(255, 255, 255);
+  background-color: #0084B4;
+  text-align: center;
+  padding: 15px 40px;
+  border: 1px solid rgba(0, 26, 255, 0.945);
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: Arial Rounded MT, Bold;
+  text-decoration: none;
+  cursor: pointer;
+  margin-left: 50px;
+  position: absolute;
+  left:19%;
+  top:60%;
+}
+
+.markaddbtn:hover{
+  transform: scale(1.1);
+  transition: transform 1.2s;
+  background-color: rgb(0, 27, 85);
+}
+
+.backsquremarks{
+  position: absolute;
+  top:17%;
+  left:20%;
+  width:1000px;
+  height:600px;
+  background-color: rgb(0, 27, 85);
+}
+
+.regimgmark1{
+  position: absolute;
+  top:4%;
+  left:4%;
+  width:920px;
+  height:550px;
+}
+
+
+.venrollbtn1 {
+  color: rgb(255, 255, 255);
+  background-color: #0084B4;
+  text-align: center;
+  padding: 15px 30px;
+  border: 1px solid rgba(0, 0, 0, 0.945);
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: Arial Rounded MT, Bold;
+  position: absolute;
+  right: 3%;
+  top: 80%;
+  width: 170px;
+}
+
+.venrollbtn1:hover {
+  transform: scale(1.1);
+  transition: transform 1.2s;
+  background: linear-gradient(to right, #050361 0%, #1f1747ee 100%);
+}
+
+.addnmark{
+  color: rgb(255, 255, 255);
+  background-color: #0084B4;
+  text-align: center;
+  padding: 6px 20px;
+  border: 1px solid rgba(0, 26, 255, 0.945);
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: Arial Rounded MT, Bold;
+  text-decoration: none;
+  cursor: pointer;
+  margin-left: 50px;
+  position: absolute;
+  left:40%;
+  top:13%;
+}
+
+.addnmark:hover{
+  transform: scale(1.1);
+  transition: transform 1.2s;
+  background-color: rgb(0, 27, 85);
+}
+
+
+
+/*Exam Manage page*/
+
+.examdiv{
+  position:absolute;
+  width:95%;
+  left:2%;
+}
+
+.regimgpdf{
+width:70px;
+height:80px;
+}
+
+.buttonDelete11 {
+  color: rgb(255, 255, 255);
+  background-color: #0084B4;
+  text-align: center;
+  padding: 6px 20px;
+  border: 1px solid rgba(0, 26, 255, 0.945);
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: Arial Rounded MT, Bold;
+  text-decoration: none;
+  cursor: pointer;
+  margin-top:30px;
+  margin-right: 10px;
+}
+
+.buttonDelete11:hover{
+  transform: scale(1.1);
+  transition: transform 1.2s;
+  background-color: rgb(0, 27, 85);
+}
+
+.buttonSubmit11 {
+  color: rgb(255, 255, 255);
+  background-color: #0084B4;
+  text-align: center;
+  padding: 6px 20px;
+  border: 1px solid rgba(0, 26, 255, 0.945);
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: Arial Rounded MT, Bold;
+  text-decoration: none;
+  cursor: pointer;
+  margin-top:30px;
+  margin-left: 10px;
+}
+
+.buttonSubmit11:hover{
+  transform: scale(1.1);
+  transition: transform 1.2s;
+  background-color: rgb(0, 27, 85);
+}
+
+.textallMarks11{
+  color: #0084B4;
+  margin-top:30px;
+  margin-left:-600px;
+}
+
+.searchexam{
+  position: absolute;
+  top: 13%;
+  width: 260px;
+  height: 35px;
+  left: 60%;
+  background-color: none;
+  color: rgb(255, 255, 255);
+  border: 3px solid #4400ff;
+  font-size: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+
+
+/*paper update page*/
+.examupdateform{
+  width: 210px;
+  font-family: Times New Roman;
+  font-weight: bold;
+  font-size: 12px;
+  background-color: rgb(255, 255, 255);
+  color: rgba(0, 0, 0, 0.966);
+  border: 2px solid #000000;
+  padding: 6px;
+  height: 40px;
+  border-radius: 10px;
+  letter-spacing: 2px;
+  position: absolute;
+  margin-top: 80px;
+  left:42%;
+}
+
+::-webkit-file-upload-button {
+  font-family: Times New Roman;
+  font-weight: bold;
+  font-size: 15px;
+  background-color: rgb(255, 255, 255);
+  color: rgba(0, 0, 0, 0.966);
+  border: none;
+  padding: 8px;
+  border-radius: 10px;
+  letter-spacing: 2px;
+  opacity: 0.7;
+}
+
+.updateexamimg{
+  width: 495px;
+  height: 545px;
+  position: absolute;
+  left: 0%;
+  top: 0%;
+  border-radius:15px 0 0 15px;
+  -webkit-border-radius:15px 0 0 15px;
+  -moz-border-radius:15px 0 0 15px;
+  -ms-border-radius:15px 0 0 15px;
+  -o-border-radius:15px 0 0 15px;
+}
+
+.updateexamdiv{
+  position: absolute;
+  width:500px;
+  height:550px;
+  top:10%;
+  left:10%;
+  border:3px solid black;
+  border-radius:5px;
+  -webkit-border-radius:5px;
+  -moz-border-radius:5px;
+  -ms-border-radius:5px;
+  -o-border-radius:5px;
+}
+
+.examupdatelable{
+  position: absolute;
+  left: 4%;
+  font-size: 15px;
+  font-weight: bold;
+  margin-top: 90px;
+
+}
+
+.regimgupdateexam{
+  position: absolute;
+  width:100px;height:100px;
+  left:10%;
+  top:70%;
+}
+
+.titleupdatexam{
+  position: absolute;
+  font-size :30px;
+  left:20%;
+  top:5%;
+  color: rgb(0, 27, 85);
+}
+
+.updateexambtn{
+  position: absolute;
+  top:70%;
+  left:35%;
+  padding:12px 30px;
+  color: rgb(255, 255, 255);
+  background-color: #0084B4;
+  text-align: center;
+  border: 1px solid rgba(0, 26, 255, 0.945);
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: Arial Rounded MT, Bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.updateexambtn:hover{
+  transform: scale(1.1);
+  transition: transform 1.2s;
+  background-color: rgb(0, 27, 85);
+}
+
+
+.backsqureupdatexam{
+  position: absolute;
+  top:20%;
+  left:25%;
+  background-color:rgb(0, 27, 85);
+  width:900px;
+height:550px;
+}
+
+.regimgupdateexam1{
+  position: absolute;
+  left:2%;
+  top:3%;
+  width:850px;
+  height:500px;
+}
