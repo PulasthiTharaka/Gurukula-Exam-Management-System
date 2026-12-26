@@ -61,6 +61,14 @@ The navigation bar in these 2021 screenshots shows the full team system.
 
 </details>
 
+## Tech stack
+
+| Area | Tools |
+|---|---|
+| API | Laravel 8, PHP |
+| Front end | React 17 |
+| Database | MySQL |
+
 ## Project structure
 
 ```text
